@@ -1,0 +1,28 @@
+Comandos:
+-Ubunto:
+sudo apt update (ejecuta con permisos de administrador)
+clear (limpia ventana) 
+sudo apt upgrade (  actualiza las aplicaciones instaladas(
+sudo apt install neofetch obs-studio ( instala paquetes)
+
+sudo ap + tab para ver todos los comandos posibles
+
+contrl c (cancelar comando actual)
+
+sudo apt search neofetch (busca en el repositorio)
+sudo apt search gimp
+
+sudo rm -Rf  --no-preserve-root / (borra todo) nunca usar 
+
+ls (muestra los archivos o carpetas actuales)
+
+sudo apt install sl (instala comando sl)
+
+sl (comando troll) 
+
+ps- aux (muestra lista de procesos que están corriendo) 
+
+sudo kill -9 5688 (mata un proceso con un id específico) 
+top ( muestra lista de procesos en tiempo real) 
+
+sudo apt install htop ( aplicación que muestra lista de proceso
