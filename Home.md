@@ -1,8 +1,11 @@
 Comandos:
 -Ubunto:
 sudo apt update (ejecuta con permisos de administrador)
+
 clear (limpia ventana) 
+
 sudo apt upgrade (  actualiza las aplicaciones instaladas(
+
 sudo apt install neofetch obs-studio ( instala paquetes)
 
 sudo ap + tab para ver todos los comandos posibles
