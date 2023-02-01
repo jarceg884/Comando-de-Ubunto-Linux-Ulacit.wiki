@@ -64,6 +64,9 @@ mkdir -p "n1/n2" (crea directorios de archivos)
 
 adduser (añade usuarios)
 
+sudo passwd "usuario" (cambia la contraseña)
+
+
 
 
 
