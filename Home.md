@@ -60,6 +60,8 @@ ip addr (muestra direcciòn ip del ubuntu)
 
 nano archivo.txt (editor de texto en consola)
 
+mkdir -p "n1/n2" (crea directorios de archivos)
+
 
 
 
