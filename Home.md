@@ -21,6 +21,8 @@ head -n "num" (muestra filas de un archivo)
 
 cat (muestra todo el contenido de un archivo)
 
+cat /var/log/dmesg | more
+
 history (muestra el historial de comandos que he digitado)
 
 rm .bash_history (borra historial)
@@ -57,5 +59,10 @@ sudo systemctl status ssh (estado del server)
 ip addr (muestra direcciòn ip del ubuntu)
 
 nano archivo.txt (editor de texto en consola)
+
+
+
+
+
 
 
