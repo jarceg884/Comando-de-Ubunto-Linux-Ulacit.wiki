@@ -62,7 +62,7 @@ nano archivo.txt (editor de texto en consola)
 
 mkdir -p "n1/n2" (crea directorios de archivos)
 
-adduser (añade usuarios)
+audo adduser "nombre" (añade usuarios)
 
 sudo passwd "usuario" (cambia la contraseña)
 
