@@ -17,6 +17,18 @@ sudo apt search gimp
 
 sudo rm -Rf  --no-preserve-root / (borra todo) nunca usar 
 
+head -n "num" (muestra filas de un archivo)
+
+cat (muestra todo el contenido de un archivo)
+
+history (muestra el historial de comandos que he digitado)
+
+rm .bash_history (borra historial)
+
+tail (muestra el final de un archivo)
+
+
+
 ls (muestra los archivos o carpetas actuales)
 
 sudo apt install sl (instala comando sl)
@@ -43,5 +55,7 @@ sudo systemctl start ssh (levantar servicios del sistema)
 sudo systemctl status ssh (estado del server) 
 
 ip addr (muestra direcciòn ip del ubuntu)
+
+nano archivo.txt (editor de texto en consola)
 
 
